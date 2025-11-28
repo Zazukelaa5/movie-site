@@ -1,0 +1,8 @@
+:root {
+    --primary-color: #ff0000; /* Red */
+    --secondary-color: #000000; /* Black */
+    --text-color: #ffffff; /* White */
+    --accent-color: #ff4d4d; /* Light Red */
+    --border-color: #ff0000; /* Red for borders */
+    --background-color: #000000; /* Black background */
+}
